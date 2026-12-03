@@ -10,8 +10,8 @@
     "@visual-regression-tracker/agent-playwright": "^6.0.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^26.0.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2"
   }
 }

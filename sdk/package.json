@@ -11,8 +11,8 @@
     "@visual-regression-tracker/sdk-js": "^6.0.0"
   },
   "devDependencies": {
-    "@types/node": "^26.0.0",
-    "playwright": "^1.65.0",
+    "@types/node": "^26.6.11",
+    "playwright": "^1.65.1",
     "typescript": "^7.0.2"
   }
 }
